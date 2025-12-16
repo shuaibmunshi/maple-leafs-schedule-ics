@@ -5,7 +5,7 @@ colorama==0.4.6
 ConfigParser==7.2.0
 cryptography==46.0.2
 docutils==0.22.2
-filelock==3.19.1
+filelock==3.20.1
 h2==4.3.0
 HTMLParser==0.0.2
 ipython==9.6.0
